@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Customer Intelligence & Workflow Automation Platform",
+  "description": "Stateful agentic workflow monitoring console with MCP tool servers, RAG retrieval benchmarks, RDF/SPARQL knowledge graph, churn prediction, and golden dataset evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
